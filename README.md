@@ -17,6 +17,6 @@ I'm a third-year Software Engineering undergraduate at Universiti Sains Malaysia
 - Asibily, an accessible job platform built with Flutter and Supabase
 - PPDK Digital Learning Platform, a learning platform prototype for children with special needs
 
-Details and links are in my [internship portfolio]((https://github.com/scarybabymonster/internship_portfolio.git)).
+Details and links are in my [internship portfolio](https://github.com/scarybabymonster/internship_portfolio.git).
 
 **Contact:** imandelaila2005@gmail.com | [LinkedIn](https://www.linkedin.com/in/wan-iman-delaila-wan-ikhwan-aris-097946345)
