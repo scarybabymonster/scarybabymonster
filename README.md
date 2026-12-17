@@ -19,4 +19,4 @@ I'm a third-year Software Engineering undergraduate at Universiti Sains Malaysia
 
 Details and links are in my [internship portfolio](https://github.com/scarybabymonster/internship-portfolio).
 
-**Contact:** imandelaila2005@gmail.com | [LinkedIn](https://linkedin.com/in/wan-iman-delaila)
+**Contact:** imandelaila2005@gmail.com | [LinkedIn](www.linkedin.com/in/wan-iman-delaila-wan-ikhwan-aris-097946345)
